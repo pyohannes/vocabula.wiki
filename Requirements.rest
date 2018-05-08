@@ -1,0 +1,6 @@
+Requirements
+============
+1. Read files of the `vok` format.
+2. Write files of the `vok` format.
+3. Ask questions.
+4. Log progress.
