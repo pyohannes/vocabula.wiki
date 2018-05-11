@@ -1,0 +1,15 @@
+.. code::
+
+    vocable : wordlist '<' rate '>' wordlist
+
+    rate : [0-9]*
+
+    wordlist : word wordlist
+             |
+
+    word: text description
+
+    text: [^(]+
+
+    description: '(' [^)]* ')'
+               |
