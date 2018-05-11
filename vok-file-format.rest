@@ -9,7 +9,7 @@
 
     word        : text description
 
-    text        : [^(]+
+    text        : [^(<>]+
 
     description : '(' [^)]* ')'
                 |
